@@ -1,0 +1,20 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Helvetica Neue', sans-serif;
+  color: #fff;
+}
+
+/* Make full screen layout */
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+/* Dark background */
+body {
+  background-color: #111;
+}
